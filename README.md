@@ -1,5 +1,3 @@
-# steam-game-recommender
-
 # Steam 게임 추천기
 
 재미있게 플레이한 게임을 입력하면, Steam 게임 데이터의 태그를 비교해
